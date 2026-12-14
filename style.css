@@ -630,3 +630,9 @@ footer a{font-size:13px;text-transform:lowercase;letter-spacing:0;font-weight:40
 .whyhead{font-size:13px;font-weight:400;color:var(--stone);margin:0 0 10px;}
 @media(max-width:640px){ .essay .flow li{grid-template-columns:1fr;} .f-arrow{text-align:left;} }
 @media print{ .kf-tools,.kitfield .controls{display:none!important;} .kf-body,.kf-links{margin-left:0;} }
+
+/* nothing may be wider than its column, or it slides under the fixed menu */
+.log-add{grid-template-columns:52px minmax(0,140px) minmax(0,1fr) minmax(0,2fr) minmax(0,120px) auto;}
+.log-add input,.log-add select{min-width:0;width:100%;}
+.wrap img,.wrap video,.wrap table{max-width:100%;}
+.lanes-wrap,.log{max-width:100%;overflow-x:auto;}
