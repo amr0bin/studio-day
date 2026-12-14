@@ -646,3 +646,11 @@ footer a{font-size:13px;text-transform:lowercase;letter-spacing:0;font-weight:40
 .essay.curriculum td:first-child{color:var(--ink-strong);min-width:120px;}
 .essay.curriculum table.wide{min-width:980px;}
 .essay.curriculum table.wide td:first-child{white-space:nowrap;min-width:0;}
+
+/* ── SYLLABI ── */
+.syl-toc{columns:2;column-gap:40px;font-size:14.5px;padding-left:22px;max-width:760px;}
+.syl-toc li{margin:0 0 6px;break-inside:avoid;}
+.essay.syllabi h2.syl{margin-top:72px;padding-top:26px;border-top:1px solid var(--hair);font-size:20px;scroll-margin-top:24px;}
+.essay.syllabi h2.syl + p{color:var(--stone);font-size:13.5px;}
+.essay.curriculum h2{scroll-margin-top:24px;}
+@media(max-width:640px){ .syl-toc{columns:1;} }

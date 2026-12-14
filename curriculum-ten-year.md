@@ -168,3 +168,61 @@ Each of these is a task with a next step.
 - What years six to ten look like in detail. They are rewritten each November.
 
 If an art history MA turns out to be required and does not fit, the contemporary arts door stays open on the same file.
+
+## The curriculum as twenty courses
+
+One course a semester for ten years: nineteen chosen from the calendars of UBC, SFU, and UVic, and one on disability arts from Toronto Metropolitan. I follow each one myself, and enrol for credit wherever I can, so the same study also counts on a transcript. The first course starts in January 2027 and the twentieth ends in November 2036. Spring runs January to April, fall runs September to November, and December stays clear. The 150 studies and the weekly essays continue through every course, and the essays are the coursework. Each course name opens its syllabus.
+
+I chose them by three tests: they cover the range of periods and places an art history program asks for, they ground me in contemporary art for SFU, and each one feeds the figure, the face, the table, or the writing. Course titles are from the three calendars, read 14 December 2026. Not every course runs every year, so the order will shift.
+
+| # | Semester | Course | Where | Why this one | In the studio alongside |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Spring 2027 | [AHVS 200 Artists' Materials and Techniques](syllabi.html#1-artists-materials-and-techniques) | UVic | The ground under Pentimento | Drawing from life: seeing and structure |
+| 2 | Fall 2027 | [ARTH 102 World Art and Architecture Before 1800](syllabi.html#2-world-art-and-architecture-before-1800) | UBC | The long survey, and the prerequisite for what follows | Colour, paint, and the table |
+| 3 | Spring 2028 | [CA 118 Contemporary Art History](syllabi.html#3-contemporary-art-history) | SFU | The grounding SFU asks for | Studies into paintings: the large piece |
+| 4 | Fall 2028 | [ARTH 300 Seminar on Methods and Approaches in Art History](syllabi.html#4-methods-and-approaches-in-art-history) | UBC | Required of every art history major | Larger work on panel |
+| 5 | Spring 2029 | [ARTH 321 Public and Private Bodies: Italian Renaissance Art and Culture](syllabi.html#5-public-and-private-bodies-italian-renaissance-art) | UBC | The body, at the start of the tradition I paint in | The series: the first ten of twenty |
+| 6 | Fall 2029 | [ARTH 324 Urban and Courtly Arts in Early Modern Northern Europe (1600 to 1700)](syllabi.html#6-the-portrait-and-the-table-northern-europe-1600-to-1700) | UBC | The portrait and the table in the century that made them | The series: the second ten |
+| 7 | Spring 2030 | [DST 509 Disability Arts and Culture](syllabi.html#7-disability-arts-and-culture) | Toronto Metropolitan, online | Disability arts in Canada: how it is made, funded, curated, and argued for. Taken after the MSc, as the commission begins. | The commission drawings |
+| 8 | Fall 2030 | [CA 319W Critical Writing in the Arts](syllabi.html#8-critical-writing-in-the-arts) | SFU | The essays brought to a standard someone else marks | Larger paintings |
+| 9 | Spring 2031 | [ARTH 339 19th-Century Art and Social Space](syllabi.html#9-nineteenth-century-art-and-social-space) | UBC | Where modern painting of ordinary life begins | The exhibition body |
+| 10 | Fall 2031 | [ARTH 340 20th Century Art and Culture: The Triumph and Demise of Modernism](syllabi.html#10-the-twentieth-century-modernism-and-the-figure) | UBC | The century my painters answer to | The first exhibition |
+| 11 | Spring 2032 | [ARTH 313 Art, Church, Society and their Margins in the Later Middle Ages](syllabi.html#11-the-sacred-image-art-church-and-the-margins-in-the-later-middle-ages) | UBC | The sacred image, and a period before 1400 | Drawing from life again: the long pose, more than one figure |
+| 12 | Fall 2032 | [ARTH 377 Arts of the Northwest Coast Peoples: The South](syllabi.html#12-arts-of-the-northwest-coast-peoples-the-south) | UBC | The art of the place I work in | Anatomy from memory |
+| 13 | Spring 2033 | [ARTH 344 Contemporary Conversations about Art in Kanata/Canada](syllabi.html#13-contemporary-conversations-about-art-in-kanatacanada) | UBC | The conversation my work enters | Invention: composed paintings |
+| 14 | Fall 2033 | [ARTH 360 Chinese Painting: Word and Image](syllabi.html#14-chinese-painting-word-and-image) | UBC | A painting tradition outside Europe, and one built on writing | Narrative painting |
+| 15 | Spring 2034 | [ARTH 380 Art as Technology](syllabi.html#15-art-as-technology) | UBC | Technique as history: Pentimento at depth | The second body of work begun |
+| 16 | Fall 2034 | [ARTH 382 Is Art History Queer?](syllabi.html#16-is-art-history-queer) | UBC | Who the history has been written for | The series continues |
+| 17 | Spring 2035 | [CA 424 Making/Artistic Research](syllabi.html#17-making-as-research) | SFU | Research-creation as a method, stated | The series finished |
+| 18 | Fall 2035 | [ARTH 440 Seminar in Modern and Contemporary Art](syllabi.html#18-seminar-in-modern-and-contemporary-art) | UBC | The 400-level seminar, and a research paper | The solo exhibition |
+| 19 | Spring 2036 | [CA 821 Research Methods in Contemporary Arts](syllabi.html#19-research-methods-designing-the-doctoral-project) | SFU, graduate | How a doctoral project is designed | The application, prepared |
+| 20 | Fall 2036 | [CA 823 New Approaches in Visual Art and Culture](syllabi.html#20-the-field-now-and-teaching-the-method) | SFU, graduate | The current state of the field I am applying into | The applications submitted; the method written down |
+
+What the twenty add up to:
+
+- **For UBC and UVic.** Twelve upper-level art history courses, including the methods seminar and a 400-level seminar. ARTH 101, the introduction, is left out: the survey in ARTH 102 does that work. They cover Europe before 1800 (313, 321, 324), the modern period (339, 340), Canada and the Northwest Coast (344, 377), and Asia (360). UBC's own major asks for ten upper-level courses across periods and places; UVic asks for six to eight.
+- **For SFU.** Contemporary art history, critical writing, artistic research, and two graduate seminars, beside a ten-year practice.
+- **For the work.** The body, the portrait, the table, the sacred image, technique, writing, and disability arts each have a course. Disability stays an undercurrent everywhere else. None of the three universities lists a course on disability and art, so this one comes from Toronto Metropolitan's School of Disability Studies, which lists it as online.
+
+Three things to check before I rely on this: which courses run in which year; the prerequisites for the upper-level courses; and whether I can enrol as a non-degree student or on a staff waiver. The two SFU graduate seminars may only be open once I am admitted, so until then I follow their reading lists. The reading language runs alongside, outside the twenty.
+
+Sources: [UBC Art History courses](https://vancouver.calendar.ubc.ca/course-descriptions/subject/ARTHV), [SFU Contemporary Arts courses](https://www.sfu.ca/students/calendar/2026/fall/courses/ca.html), [UVic Art History and Visual Studies courses](https://www.uvic.ca/finearts/ahvs/undergraduate/courses/index.php), [Toronto Metropolitan DST 509](https://www.torontomu.ca/calendar/2026-2027/courses/disability-studies/DST/509/).
+
+## What makes me eligible, and what self-led study cannot do alone
+
+The twenty courses give me the knowledge, the portfolio, and the writing samples. Admission also asks for a degree in the field, and the doors differ on which one.
+
+| Door | The degree it asks for | Source |
+| --- | --- | --- |
+| Contemporary arts: SFU | An MA, MFA, or equivalent, with grounding in contemporary art and/or an established practice | My notes, read 18 September 2026 |
+| Art history: UVic | Six to eight art history courses and one language | My notes, read 18 September 2026 |
+| Art history: UBC | A completed MA in art history; two languages for the doctorate | My notes, read 18 September 2026 |
+| Art, studio-based: York, PhD in Visual Arts | An MFA, or an MA with a studio concentration | [York University](https://futurestudents.yorku.ca/graduate/programs/visual-arts), read 14 December 2026 |
+| Art and visual culture, with a studio stream: Western | An MA in art history, visual culture, or curatorial studies, or an MFA, at 80% or above | [Western University](https://www.uwo.ca/visarts/grad/future/phd.html), read 14 December 2026 |
+
+So "all of the above" comes down to one master's degree in the field, on top of the two I already plan. Two routes reach it:
+
+- **An MA in art history, 2033 to 2035.** It opens UVic, UBC, Western, and SFU. The twelve upper-level art history courses above, taken for credit, and the language are what admission to it asks for. Its seminars would then replace courses 15 to 18; the studio half carries on unchanged.
+- **A low-residency MFA.** It opens York, Western, and SFU, and it is built for people who work full time. Emily Carr's runs on three July intensives.
+
+The next step is the same as the first task above: write to the graduate advisers and ask what each accepts, then choose the route by year 4.

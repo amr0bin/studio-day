@@ -6,7 +6,7 @@ Add a page to PAGES and run it again; every page picks up the new link.
 """
 import re, glob
 
-PAGES = [('ceiling.html', 'ceiling'), ('curriculum.html', 'curriculum'), ('calendar.html', 'calendar'), ('atlas.html', 'atlas'),
+PAGES = [('ceiling.html', 'ceiling'), ('curriculum.html', 'curriculum'), ('syllabi.html', 'syllabi'), ('calendar.html', 'calendar'), ('atlas.html', 'atlas'),
          ('writing.html', 'writing'), ('documentation.html', 'documentation'), ('year.html', 'the year'),
          ('studies.html', 'studies'), ('assignments.html', 'the inquiry'), ('teaching.html', 'teaching'),
          ('reference.html', 'reference'), ('pathways.html', 'pathways')]

@@ -9,6 +9,7 @@ import re, html
 src = open('curriculum-ten-year.md').read().split('\n')
 def inline(s):
     s = html.escape(s, quote=False)
+    s = re.sub(r'\[([^\]]+)\]\(([^)]+)\)', lambda m: '<a class="inline" href="%s"%s>%s</a>' % (m.group(2), '' if not m.group(2).startswith('http') else ' target="_blank" rel="noopener"', m.group(1)), s)
     s = re.sub(r'`([^`]+)`', r'<code>\1</code>', s)
     s = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', s)
     s = re.sub(r'(?<!\*)\*([^*]+)\*(?!\*)', r'<em>\1</em>', s)
@@ -19,7 +20,7 @@ while i < len(src):
     l = src[i]
     if l.startswith('# '): i += 1; continue
     if l.startswith('*') and l.endswith('*') and not note: note = inline(l.strip('*')); i += 1; continue
-    if l.startswith('## '): out.append('      <h2>%s</h2>' % inline(l[3:])); i += 1; continue
+    if l.startswith('## '): out.append('      <h2 id="%s">%s</h2>' % (re.sub(r'[^a-z0-9]+', '-', l[3:].lower()).strip('-'), inline(l[3:]))); i += 1; continue
     if l.startswith('|'):
         rows = []
         while i < len(src) and src[i].startswith('|'):

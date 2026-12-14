@@ -22,6 +22,7 @@ do not have to be made again.
 | `atlas.html` | **The atlas.** The artists the practice is in conversation with, and the funders, prizes and residencies that return hours to it. One world map, two layers. |
 | `calendar.html` | **The calendar.** The calls that fit this practice, with what each one needs, and beneath them **the whole field**: every call in the Art Opportunities + Supports kit, by deadline month, filterable by discipline, type and place. |
 | `curriculum.html` | **The curriculum.** The ten-year outline, 2026 to 2036: four strands, what each year produces, the paths to mastery, and the doctoral doors. Generated from `curriculum-ten-year.md` by `python3 _build/build_curriculum.py`; edit the markdown. |
+| `syllabi.html` | **Syllabi.** A self-led syllabus for each of the twenty courses in the curriculum: the question, what I can do by the end, four units, what I hand in. Generated from `_build/syllabi.source.html` by `python3 _build/build_syllabi.py`. Each course on the curriculum page links to its syllabus. |
 | `reference.html` | **Reference.** The kit's guides, templates, rights, money and supports, by category. Each entry opens the full guide in the kit. Generated; see below. |
 | `pathways.html` | **Pathways.** How the opportunities lead to one another, with the published eligibility rule behind each link. |
 
