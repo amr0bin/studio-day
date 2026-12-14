@@ -87,9 +87,14 @@
   .legend .sz{border-radius:0;background:var(--stone);flex-shrink:0;}
   .legend .sw{width:9px;height:9px;border-radius:0;flex-shrink:0;}
 
-  .section{padding:8px 0;max-width:820px;}
-  .section h2{font-size:13px;letter-spacing:.01em;text-transform:lowercase;color:var(--stone);
-    font-weight:400;margin:40px 0 10px;}
+  .section{padding:8px 0;max-width:760px;}
+  .section h2{font-size:17px;letter-spacing:0;text-transform:lowercase;color:var(--ink);
+    font-weight:400;margin:56px 0 14px;padding-top:22px;border-top:1px solid var(--hair);}
+  .section h2:first-child{border-top:0;padding-top:0;margin-top:24px;}
+  .section p{margin:0 0 14px;}
+  .section .settled{margin:6px 0 8px;}
+  .section .about-table{margin:18px 0 0;font-size:14.5px;}
+  .section .about-table th{font-weight:400;color:var(--stone);font-size:13px;}
   .about-table{width:100%;border-collapse:collapse;margin:6px 0 0;font-size:13.5px;}
   .about-table th{text-align:left;color:var(--ink-strong);font-weight:600;padding:.4rem 1rem .4rem 0;border-bottom:1px solid var(--hair);}
   .about-table td{color:var(--ink);padding:.5rem 1rem .5rem 0;border-bottom:1px solid var(--hair-soft);line-height:1.5;vertical-align:top;}
@@ -335,9 +340,12 @@
       </figure>
 
       <h2>The scholarly ledger</h2>
-      <p>Patreon is the practice, not the sample. SFU&rsquo;s doctoral application accepts MA or MFA papers, other academic writing, catalogue essays, published articles, and grant applications. Read 18 September 2026. Four of those five are open to me now.</p>
-      <p>The target is four to six citable items by 2036, one every twelve to eighteen months. SSHRC counts any identifiable contribution to the advancement, development and mobilization of knowledge, including public scholarship. What matters is that it was placed somewhere with a citation.</p>
-      <table>
+      <dl class="settled">
+        <div><dt>The rule</dt><dd>Patreon is the practice, not the sample.</dd></div>
+        <div><dt>What counts</dt><dd>MA or MFA papers, other academic writing, catalogue essays, published articles, and grant applications<span>SFU&rsquo;s doctoral application, read 18 September 2026. Four of those five are open to me now. SSHRC counts any identifiable contribution to the advancement, development and mobilization of knowledge, including public scholarship.</span></dd></div>
+        <div><dt>The target</dt><dd>Four to six citable items by 2036<span>One every twelve to eighteen months. What matters is that it was placed somewhere with a citation.</span></dd></div>
+      </dl>
+      <table class="about-table">
         <thead>
           <tr><th>Form</th><th>Where</th><th>What it takes</th></tr>
         </thead>
@@ -351,21 +359,23 @@
       </table>
 
       <h2>The question, once a year</h2>
-      <p>One dated paragraph each November on what the practice has found. Not what I made, or what it is about.</p>
-      <p>Every grant, residency and doctoral form asks for it, and it is free. Ten dated versions in the repository are a research trajectory anyone can check.</p>
+      <dl class="settled">
+        <div><dt>What</dt><dd>One dated paragraph each November on what the practice has found<span>Not what I made, or what it is about.</span></dd></div>
+        <div><dt>Why</dt><dd>Every grant, residency and doctoral form asks for it, and it is free<span>Ten dated versions in the repository are a research trajectory anyone can check.</span></dd></div>
+      </dl>
 
       <h2>What the writing is held to</h2>
       <p>I check these by counting before I publish, because each one reads as competent prose and survives a reread.</p>
-      <ul class="standard-list">
-        <li><b>No bridging by geometry.</b> No same territory, other end, or different angle. A spatial phrase claims a relation without making one.</li>
-        <li><b>No reversal family.</b> No not-this-but-that, and no two sentences doing the work of one.</li>
-        <li><b>Em dashes under five per thousand words.</b> The em dash hides a sentence that has not decided what it is.</li>
-        <li><b>No self-description.</b> The writing does not announce itself or tell the reader how to take it.</li>
-        <li><b>Star to ground under one in eight.</b> Most of the page must carry weight. Too many memorable lines and none are.</li>
-        <li><b>A 1,500 word floor, with 700 to 1,000 of body.</b> The artists get space and the theory is compressed. If it runs long, I cut the framework first.</li>
-        <li><b>Anchors checked character by character.</b> Against the source, every time. AI tools give confident, wrong citation details.</li>
-        <li><b>Contested reception named.</b> A debate with named critics goes in unresolved. If it cannot be documented, I describe the tension in the work.</li>
-      </ul>
+      <dl class="settled ref">
+        <div><dt>No bridging by geometry</dt><dd>No same territory, other end, or different angle. A spatial phrase claims a relation without making one.</dd></div>
+        <div><dt>No reversal family</dt><dd>No not-this-but-that, and no two sentences doing the work of one.</dd></div>
+        <div><dt>Em dashes under five per thousand words</dt><dd>The em dash hides a sentence that has not decided what it is.</dd></div>
+        <div><dt>No self-description</dt><dd>The writing does not announce itself or tell the reader how to take it.</dd></div>
+        <div><dt>Star to ground under one in eight</dt><dd>Most of the page must carry weight. Too many memorable lines and none are.</dd></div>
+        <div><dt>A 1,500 word floor, with 700 to 1,000 of body</dt><dd>The artists get space and the theory is compressed. If it runs long, I cut the framework first.</dd></div>
+        <div><dt>Anchors checked character by character</dt><dd>Against the source, every time. AI tools give confident, wrong citation details.</dd></div>
+        <div><dt>Contested reception named</dt><dd>A debate with named critics goes in unresolved. If it cannot be documented, I describe the tension in the work.</dd></div>
+      </dl>
     </div>
 
     <div class="section">
