@@ -22,15 +22,15 @@ s = swap('  @media (max-width:680px){.wrap{padding:0 20px;}}',
     flex-wrap:wrap;padding:26px 0 18px;border-bottom:1px solid var(--hair);}
   .mark{font-weight:600;font-size:15px;letter-spacing:.02em;color:var(--ink-strong);text-decoration:none;}
   .navlinks{display:flex;flex-wrap:wrap;gap:20px;}
-  .navlinks a{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--stone);
-    font-weight:600;text-decoration:none;transition:color .2s var(--ease);}
+  .navlinks a{font-size:13px;letter-spacing:.01em;text-transform:lowercase;color:var(--stone);
+    font-weight:400;text-decoration:none;transition:color .2s var(--ease);}
   .navlinks a:hover{color:var(--ink);}
   .navlinks a[aria-current="page"]{color:var(--ink-strong);}
-  .outlink{display:block;background:var(--panel);border:1px solid var(--hair);border-radius:8px;
+  .outlink{display:block;background:var(--panel);border:1px solid var(--hair);border-radius:0;
     padding:18px 20px;margin:0 0 8px;text-decoration:none;transition:border-color .2s var(--ease);}
   .outlink:hover{border-color:var(--stone);}
-  .outlink .ol-k{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;
-    color:var(--stone);font-weight:600;display:block;margin:0 0 5px;}
+  .outlink .ol-k{font-size:13px;letter-spacing:.01em;text-transform:lowercase;
+    color:var(--stone);font-weight:400;display:block;margin:0 0 5px;}
   .outlink .ol-t{font-size:16px;color:var(--ink-strong);font-weight:500;display:block;margin:0 0 5px;}
   .outlink .ol-d{font-size:13.5px;color:var(--ink);display:block;}
   .standard-list{list-style:none;padding:0;margin:0;}
@@ -38,9 +38,9 @@ s = swap('  @media (max-width:680px){.wrap{padding:0 20px;}}',
   .standard-list li:last-child{border-bottom:none;}
   .standard-list b{color:var(--ink-strong);font-weight:600;}
   .photo-hero{margin:34px 0 8px;max-width:760px;}
-  .photo-hero img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:6px;}
+  .photo-hero img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:0;}
   .photo-inline{margin:34px 0;max-width:390px;}
-  .photo-inline img{display:block;width:100%;height:auto;border-radius:6px;}
+  .photo-inline img{display:block;width:100%;height:auto;border-radius:0;}
   figcaption{font-size:12px;line-height:1.55;color:var(--stone);margin-top:11px;}
   @media (max-width:680px){.wrap{padding:0 20px;}}''', s)
 
@@ -53,14 +53,19 @@ s = swap('''  <div class="wrap">
     </header>''',
 '''  <div class="wrap">
     <nav class="topbar" aria-label="Studio Day">
-      <a class="mark" href="index.html">Studio&nbsp;Day</a>
+      <a class="mark" href="index.html">studio<br>day</a>
       <div class="navlinks">
-        <a href="atlas.html">Atlas</a>
-        <a href="writing.html" aria-current="page">Writing</a>
-        <a href="documentation.html">Documentation</a>
-        <a href="year.html">The Year</a>
-        <a href="studies.html">Studies</a>
-        <a href="teaching.html">Teaching</a>
+        <a href="ceiling.html">ceiling</a>
+        <a href="calendar.html">calendar</a>
+        <a href="atlas.html">atlas</a>
+        <a href="writing.html" aria-current="page">writing</a>
+        <a href="documentation.html">documentation</a>
+        <a href="year.html">the year</a>
+        <a href="studies.html">studies</a>
+        <a href="assignments.html">the inquiry</a>
+        <a href="teaching.html">teaching</a>
+        <a href="reference.html">reference</a>
+        <a href="pathways.html">pathways</a>
       </div>
     </nav>
 

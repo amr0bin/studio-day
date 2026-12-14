@@ -15,17 +15,19 @@
   <div class="wrap">
 
     <nav class="topbar" aria-label="Studio Day">
-      <a class="mark" href="index.html">Studio&nbsp;Day</a>
+      <a class="mark" href="index.html">studio<br>day</a>
       <div class="navlinks">
-        <a href="ceiling.html">Ceiling</a>
-        <a href="calendar.html">Calendar</a>
-        <a href="atlas.html">Atlas</a>
-        <a href="writing.html">Writing</a>
-        <a href="documentation.html">Documentation</a>
-        <a href="year.html">The Year</a>
-        <a href="studies.html">Studies</a>
-        <a href="assignments.html">The Inquiry</a>
-        <a href="teaching.html">Teaching</a>
+        <a href="ceiling.html">ceiling</a>
+        <a href="calendar.html" aria-current="page">calendar</a>
+        <a href="atlas.html">atlas</a>
+        <a href="writing.html">writing</a>
+        <a href="documentation.html">documentation</a>
+        <a href="year.html">the year</a>
+        <a href="studies.html">studies</a>
+        <a href="assignments.html">the inquiry</a>
+        <a href="teaching.html">teaching</a>
+        <a href="reference.html">reference</a>
+        <a href="pathways.html">pathways</a>
       </div>
     </nav>
 
@@ -66,6 +68,22 @@
     <section class="rolling">
       <p class="cards-head">Rolling, or undated</p>
       <ul id="rolling-list" class="rolling-list"></ul>
+    </section>
+
+    <section class="kitfield" id="kit">
+      <p class="cards-head">The whole field</p>
+      <p class="kit-lede">Everything above is what fits this practice, with what each one needs. Below is every call in the <a class="inline" href="https://art-opportunities-and-supports.notion.site/" target="_blank" rel="noopener">Art Opportunities + Supports</a> kit, across visual art, writing, film and interdisciplinary work, as read on 14 December 2026. Dates marked estimated are last cycle's and have to be confirmed on the official page. The guides each call asks for are on <a class="inline" href="reference.html">Reference</a>, and how calls lead to one another is on <a class="inline" href="pathways.html">Pathways</a>.</p>
+      <div class="controls">
+        <div class="chips" id="kf-group" role="group" aria-label="Discipline"></div>
+        <span class="count" id="kf-count"></span>
+      </div>
+      <div class="kf-tools">
+        <label>type <select id="kf-type"></select></label>
+        <label>where <select id="kf-geo"></select></label>
+        <label><input type="checkbox" id="kf-past"> show closed</label>
+        <input type="search" id="kf-q" placeholder="search the kit" aria-label="Search the kit" />
+      </div>
+      <div id="kf-list" class="kf-list" aria-live="polite"></div>
     </section>
 
     <section class="essay">
@@ -178,6 +196,64 @@ Array.prototype.forEach.call(document.querySelectorAll(".card-tile > img"), func
   function upd(){var n=0;Array.prototype.forEach.call(boxes,function(b){if(b.checked)n++;});prog.textContent=n+" of "+boxes.length+" ready";}
   Array.prototype.forEach.call(boxes,function(b){b.checked=!!store[b.dataset.k];b.addEventListener("change",function(){store[b.dataset.k]=b.checked;try{localStorage.setItem("studio-kit",JSON.stringify(store));}catch(e){}upd();});});
   upd();
+})();
+</script>
+<script src="kit-calls.js"></script>
+<script>
+/* The whole field: every call in the kit, grouped by deadline month. */
+(function(){
+  var C=window.STUDIO_KIT_CALLS||[]; var list=document.getElementById("kf-list"); if(!list) return;
+  var M=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+  function fmt(iso){var p=iso.slice(0,10).split("-");return parseInt(p[2],10)+" "+M[parseInt(p[1],10)-1]+" "+p[0];}
+  function money(n){return "$"+Math.round(n).toLocaleString("en-CA");}
+  var today=new Date(); var iso=today.getFullYear()+"-"+("0"+(today.getMonth()+1)).slice(-2)+"-"+("0"+today.getDate()).slice(-2);
+  var state={group:"all",type:"",geo:"",past:false,q:""};
+  function uniq(k){var o={};C.forEach(function(c){if(c[k])o[c[k]]=1;});return Object.keys(o).sort();}
+  var gw=document.getElementById("kf-group");
+  gw.innerHTML=["all"].concat(uniq("group")).map(function(g){return '<button class="chip'+(g==="all"?" is-active":"")+'" data-g="'+esc(g)+'" aria-pressed="'+(g==="all")+'">'+(g==="all"?"Everything":esc(g))+'</button>';}).join("");
+  Array.prototype.forEach.call(gw.querySelectorAll(".chip"),function(b){b.addEventListener("click",function(){state.group=b.getAttribute("data-g");
+    Array.prototype.forEach.call(gw.querySelectorAll(".chip"),function(o){var on=o===b;o.classList.toggle("is-active",on);o.setAttribute("aria-pressed",on);});render();});});
+  function fill(id,k,all){var s=document.getElementById(id);s.innerHTML='<option value="">'+all+'</option>'+uniq(k).map(function(v){return '<option>'+esc(v)+'</option>';}).join("");
+    s.addEventListener("change",function(){state[k]=s.value;render();});}
+  fill("kf-type","type","any type"); fill("kf-geo","geo","anywhere");
+  document.getElementById("kf-past").addEventListener("change",function(e){state.past=e.target.checked;render();});
+  document.getElementById("kf-q").addEventListener("input",function(e){state.q=e.target.value.toLowerCase();render();});
+  function row(label,v){if(v===undefined||v===null||v===""||(v.join&&!v.length))return "";return '<div><dt>'+label+'</dt><dd>'+esc(v.join?v.join(", "):v)+'</dd></div>';}
+  function item(c){
+    var closed=c.date&&c.date.slice(0,10)<iso;
+    var when=c.date?fmt(c.date):(c.month==="Rolling"?"Rolling":"To be announced");
+    var flag=c.verification==="Needs checking"?'<span class="flag exp">lead, needs checking</span>':(c.status==="Estimated from last cycle"?'<span class="flag exp">estimated</span>':(c.status==="Confirmed"?'<span class="flag">confirmed</span>':""));
+    return '<details class="kf'+(closed?" is-closed":"")+'"><summary><span class="u-date">'+when+(closed?" · closed":"")+'</span><span class="kf-name">'+esc(c.name)+'</span>'+flag+
+      '<span class="u-fit">'+esc([c.type,c.org,c.value?"up to "+money(c.value):""].filter(Boolean).join(" · "))+'</span></summary><dl class="kf-body">'+
+      row("This cycle",c.cycle)+row("Value",c.valueNotes)+row("Covers",c.covers)+row("Funding",c.funding)+row("Disciplines",c.disc)+
+      row("Eligibility",c.elig)+row("Career stage",c.stage)+row("Open to",c.geo)+row("Dedicated streams",c.streams)+
+      row("Entry fee",c.fee===0?"Free":(c.fee!==undefined?c.fee+(c.feeNotes?" ("+c.feeNotes+")":""):c.feeNotes))+row("Other costs",c.costs)+
+      row("Limits",c.limits)+row("Before the deadline",c.pre)+row("Start preparing",c.lead?c.lead+" weeks ahead":"")+row("Apply through",c.platform)+
+      row("Notification",c.notif)+row("Judging",c.judging)+row("Rights requested",c.rights)+row("Simultaneous submissions",c.sim)+
+      row("Publication history",c.pub)+row("Red flags",c.flags)+row("Guides it asks for",c.needs)+row("Builds on",c.on)+row("Builds toward",c.toward)+
+      row("Pairs with",c.pairs)+row("Venue",c.venue)+row("Artists who held this",c.held)+row("Read",c.verified)+
+      '</dl><p class="kf-links">'+(c.link?'<a class="inline" href="'+esc(c.link)+'" target="_blank" rel="noopener">Official page</a> · ':"")+
+      '<a class="inline" href="'+esc(c.kit)+'" target="_blank" rel="noopener">Entry in the kit</a></p></details>';
+  }
+  function render(){
+    var rows=C.filter(function(c){
+      if(state.group!=="all"&&c.group!==state.group)return false;
+      if(state.type&&c.type!==state.type)return false;
+      if(state.geo&&c.geo!==state.geo)return false;
+      if(!state.past&&c.date&&c.date.slice(0,10)<iso)return false;
+      if(state.q&&JSON.stringify(c).toLowerCase().indexOf(state.q)<0)return false;
+      return true;});
+    var groups=[],by={};
+    rows.forEach(function(c){
+      var k=c.verification==="Needs checking"&&!c.date?"Leads to confirm":(c.date?M[parseInt(c.date.slice(5,7),10)-1]+" "+c.date.slice(0,4):(c.month==="Rolling"?"Rolling":"Date to be announced"));
+      if(!by[k]){by[k]=[];groups.push(k);} by[k].push(c);});
+    var tail=["Rolling","Date to be announced","Leads to confirm"];
+    groups.sort(function(a,b){var ia=tail.indexOf(a),ib=tail.indexOf(b);if(ia<0&&ib<0)return 0;return ia-ib>0||ib<0?1:-1;});
+    list.innerHTML=groups.map(function(g){return '<h3 class="kf-month">'+g+' <span>'+by[g].length+'</span></h3>'+by[g].map(item).join("");}).join("")||'<p class="panel-empty">Nothing in the kit matches.</p>';
+    document.getElementById("kf-count").textContent=rows.length+" of "+C.length+" calls";
+  }
+  render();
 })();
 </script>
 </body>

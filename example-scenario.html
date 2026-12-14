@@ -54,10 +54,10 @@
   }
 
   .section-label {
-    font-size: 10px;
-    font-weight: 600;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
+    font-size:13px;
+    font-weight:400;
+    letter-spacing:.01em;
+    text-transform:lowercase;
     color: var(--accent);
     margin: 2.5rem 0 1rem;
   }
@@ -82,7 +82,7 @@
   }
   .metric {
     background: var(--bg-secondary);
-    border-radius: 8px;
+    border-radius:0;
     padding: 14px 16px;
   }
   .metric-label { font-size: 12px; color: var(--text-muted); margin-bottom: 3px; }
@@ -92,7 +92,7 @@
 
   .card {
     border: 1px solid var(--border);
-    border-radius: 10px;
+    border-radius:0;
     margin-bottom: 1.25rem;
     overflow: hidden;
   }
@@ -112,10 +112,10 @@
   .price-table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
   .price-table th {
     text-align: left;
-    font-size: 11px;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.07em;
+    font-size:13px;
+    font-weight:400;
+    text-transform:lowercase;
+    letter-spacing:.01em;
     color: var(--text-light);
     padding: 0 10px 10px 0;
     border-bottom: 1px solid var(--border-strong);
@@ -202,17 +202,17 @@
   }
   .optim-card {
     background: var(--bg-secondary);
-    border-radius: 8px;
+    border-radius:0;
     padding: 14px 16px;
     font-size: 13px;
     color: var(--text-muted);
     line-height: 1.6;
   }
   .optim-card-title {
-    font-size: 11px;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.07em;
+    font-size:13px;
+    font-weight:400;
+    text-transform:lowercase;
+    letter-spacing:.01em;
     color: var(--accent);
     margin-bottom: 8px;
   }
@@ -820,7 +820,7 @@
         <div class="metric-sub">Of the 6-month buffer, with ~$7,570 over</div>
       </div>
     </div>
-    <div style="background:var(--bg-secondary); border-radius:8px; padding:14px 16px; font-size:13px; color:var(--text-muted); line-height:1.8;">
+    <div style="background:var(--bg-secondary); border-radius:0; padding:14px 16px; font-size:13px; color:var(--text-muted); line-height:1.8;">
       A sold-out April release funds the full 6-month buffer from its reinvested half alone, with about $7,570 left for the practice. The $9,300 of labour paid inside the floor is separate from this split. At 60% sell-through, the reinvested half is about $6,110, which still covers the 6-month buffer. Once the 6-month buffer is funded I can begin shifting the pay/reinvest split more toward paying myself.
     </div>
   </div>
@@ -942,7 +942,7 @@
         <div class="metric-sub">For gear + reinvestment + pay</div>
       </div>
     </div>
-    <div style="background:var(--bg-secondary); border-radius:8px; padding:14px 16px; font-size:13px; color:var(--text-muted); line-height:1.8; margin-top:4px;">
+    <div style="background:var(--bg-secondary); border-radius:0; padding:14px 16px; font-size:13px; color:var(--text-muted); line-height:1.8; margin-top:4px;">
       <strong style="color:var(--text);">Realistic path:</strong> A sold-out April release leaves about $26,895 after reserves, with $9,300 of labour paid on top, so the full gear list (~$4,540–$5,065) can be bought outright after the release, timed to the tax year where the deduction helps most. Before April, what comes first is what the release needs: a camera, tripod and lights good enough to photograph each study at print resolution before it ships. The MacBook Pro follows when the releases have paid for it; a refurbished model, or a purchase timed to a tax year where I can claim the deduction, makes the most of it. I don't need everything before I start. I need enough to photograph work well and list it.
     </div>
   </div>
@@ -970,12 +970,12 @@
       <div>
         <label style="font-size:13px; color:var(--text-muted); display:block; margin-bottom:6px;">My profit from this sale or series ($)</label>
         <input type="number" id="py-profit" placeholder="e.g. 41146" min="0" step="1"
-          style="width:100%; font-family:'Asap',sans-serif; font-size:16px; padding:10px 14px; border:1px solid var(--border-strong); border-radius:8px; color:var(--text); background:var(--bg);">
+          style="width:100%; font-family:'Asap',sans-serif; font-size:16px; padding:10px 14px; border:1px solid var(--border-strong); border-radius:0; color:var(--text); background:var(--bg);">
       </div>
       <div>
         <label style="font-size:13px; color:var(--text-muted); display:block; margin-bottom:6px;">How many months did this cover?</label>
         <input type="number" id="py-months" value="3" min="1" max="12" step="1"
-          style="width:100%; font-family:'Asap',sans-serif; font-size:16px; padding:10px 14px; border:1px solid var(--border-strong); border-radius:8px; color:var(--text); background:var(--bg);">
+          style="width:100%; font-family:'Asap',sans-serif; font-size:16px; padding:10px 14px; border:1px solid var(--border-strong); border-radius:0; color:var(--text); background:var(--bg);">
       </div>
     </div>
 
@@ -1030,7 +1030,7 @@
         </div>
       </div>
 
-      <div style="background:var(--bg-secondary); border-radius:8px; padding:14px 16px; font-size:13px; color:var(--text-muted); line-height:1.8;">
+      <div style="background:var(--bg-secondary); border-radius:0; padding:14px 16px; font-size:13px; color:var(--text-muted); line-height:1.8;">
         <strong style="color:var(--text); display:block; margin-bottom:4px;">My rule of thumb</strong>
         The moment money arrives, I move <strong id="py-reserve-total" style="color:var(--text);"></strong> immediately into a separate savings account — covering tax, CPP, and materials. Of what remains, I reinvest <span id="py-split-remind" style="font-weight:600; color:var(--text);"></span>% back into the practice and pay myself the rest. As my practice grows and I build a 3–6 month operating buffer, I can gradually shift the split toward paying myself more.
       </div>

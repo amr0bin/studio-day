@@ -22,18 +22,18 @@
   .seg .seglabel{font-size:13.5px;font-weight:600;fill:var(--ink);letter-spacing:.03em;
     text-anchor:middle;pointer-events:none;transition:fill .2s var(--ease);}
   .seg.is-sel .seglabel{fill:#fff;}
-  .seg .segsub{font-size:8px;font-weight:600;fill:var(--stone);letter-spacing:.09em;
-    text-anchor:middle;pointer-events:none;text-transform:uppercase;transition:fill .2s var(--ease);}
+  .seg .segsub{font-size:8px;font-weight:400;fill:var(--stone);letter-spacing:.01em;
+    text-anchor:middle;pointer-events:none;text-transform:lowercase;transition:fill .2s var(--ease);}
   .seg:hover .segsub{fill:var(--ink);}
   .seg.is-sel .segsub{fill:rgba(255,255,255,.75);}
   .phase-arc{fill:none;stroke-width:3;stroke-linecap:butt;opacity:.55;transition:opacity .2s var(--ease);}
   .phase-arc.is-dim{opacity:.12;}
-  .hubtext{font-size:10px;font-weight:600;letter-spacing:.2em;fill:var(--stone);
-    text-anchor:middle;text-transform:uppercase;}
-  .milestone{background:var(--paper);border:1px solid var(--hair);border-radius:6px;
+  .hubtext{font-size:13px;font-weight:400;letter-spacing:.01em;fill:var(--stone);
+    text-anchor:middle;text-transform:lowercase;}
+  .milestone{background:var(--paper);border:1px solid var(--hair);border-radius:0;
     padding:14px 16px;margin:0 0 18px;}
-  .milestone .ml{font-size:10px;letter-spacing:.16em;text-transform:uppercase;
-    color:var(--stone);font-weight:600;display:block;margin:0 0 5px;}
+  .milestone .ml{font-size:13px;letter-spacing:.01em;text-transform:lowercase;
+    color:var(--stone);font-weight:400;display:block;margin:0 0 5px;}
   .milestone .mv{font-size:15.5px;color:var(--ink-strong);font-weight:500;}
   .twocol{display:grid;grid-template-columns:1fr 1fr;gap:22px;}
   @media(max-width:560px){ .twocol{grid-template-columns:1fr;} }
@@ -43,17 +43,19 @@
   <div class="wrap">
 
     <nav class="topbar" aria-label="Studio Day">
-      <a class="mark" href="index.html">Studio&nbsp;Day</a>
+      <a class="mark" href="index.html">studio<br>day</a>
       <div class="navlinks">
-        <a href="ceiling.html">Ceiling</a>
-        <a href="calendar.html">Calendar</a>
-        <a href="atlas.html">Atlas</a>
-        <a href="writing.html">Writing</a>
-        <a href="documentation.html">Documentation</a>
-        <a href="year.html">The Year</a>
-        <a href="studies.html">Studies</a>
-        <a href="assignments.html">The Inquiry</a>
-        <a href="teaching.html">Teaching</a>
+        <a href="ceiling.html">ceiling</a>
+        <a href="calendar.html">calendar</a>
+        <a href="atlas.html">atlas</a>
+        <a href="writing.html">writing</a>
+        <a href="documentation.html">documentation</a>
+        <a href="year.html" aria-current="page">the year</a>
+        <a href="studies.html">studies</a>
+        <a href="assignments.html">the inquiry</a>
+        <a href="teaching.html">teaching</a>
+        <a href="reference.html">reference</a>
+        <a href="pathways.html">pathways</a>
       </div>
     </nav>
 

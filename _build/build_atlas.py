@@ -250,14 +250,15 @@ HTML = '''<!DOCTYPE html>
 <link href="https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="style.css" />
 <style>
-  :root{--land:#ece5d8;--land-line:#ddd3c2;--coast:#c6bba7;}
+  :root{--land:#eceae8;--land-line:#dddad7;--coast:#c9c5c1;}
+
   /* The stage sits inside the same 1080px column as every other page, so the
      map and its panel line up with the prose above them rather than breaking
      out wider than the rest of the site. */
   .stage{grid-template-columns:minmax(0,1.9fr) minmax(290px,1fr);gap:24px;align-items:start;}
   .stage > .panel{position:sticky;top:20px;max-height:calc(100vh - 40px);overflow-y:auto;}
   .map-hold{position:relative;background:var(--panel);border:1px solid var(--hair);
-    border-radius:8px;overflow:hidden;}
+    border-radius:0;overflow:hidden;}
   .map{display:block;width:100%;height:auto;touch-action:none;cursor:grab;}
   @media(max-width:1080px){
     .stage{grid-template-columns:1fr;}
@@ -275,24 +276,24 @@ HTML = '''<!DOCTYPE html>
   .mk.is-sel .core{stroke-width:2;}
   .mk.is-dim{opacity:.18;pointer-events:none;}
   .zoom-controls{position:absolute;right:12px;bottom:12px;display:flex;flex-direction:column;gap:6px;}
-  .zoombtn{width:30px;height:30px;border-radius:6px;border:1px solid var(--hair);
+  .zoombtn{width:30px;height:30px;border-radius:0;border:1px solid var(--hair);
     background:var(--paper);color:var(--ink);font-size:15px;line-height:1;cursor:pointer;
     font-family:inherit;transition:all .2s var(--ease);}
   .zoombtn:hover{border-color:var(--stone);color:var(--ink-strong);}
   .legend{display:flex;flex-wrap:wrap;gap:14px;margin:16px 0 0;}
   .lg{display:inline-flex;align-items:center;gap:7px;font-size:11.5px;color:var(--stone);}
   .lg .sw{width:9px;height:9px;border-radius:50%;}
-  .lg .sw.sq{border-radius:2px;}
+  .lg .sw.sq{border-radius:0;}
   .conns{display:flex;flex-wrap:wrap;gap:7px;margin:6px 0 0;}
   .cbtn{font-family:inherit;font-size:11.5px;color:var(--ink);background:var(--paper);
-    border:1px solid var(--hair);border-radius:100px;padding:5px 12px;cursor:pointer;
+    border:1px solid var(--hair);border-radius:0;padding:5px 12px;cursor:pointer;
     display:inline-flex;align-items:center;gap:7px;transition:all .2s var(--ease);}
   .cbtn:hover{border-color:var(--stone);}
   .cbtn .cd{width:7px;height:7px;border-radius:50%;background:var(--sw);}
   .certnote{font-size:12.5px;color:var(--stone);margin:10px 0 0;}
   .roster{border-top:1px solid var(--hair);padding-top:16px;}
-  .roster summary{font-size:11px;letter-spacing:.16em;text-transform:uppercase;
-    color:var(--stone);font-weight:600;cursor:pointer;padding:6px 0;}
+  .roster summary{font-size:13px;letter-spacing:.01em;text-transform:lowercase;
+    color:var(--stone);font-weight:400;cursor:pointer;padding:6px 0;}
   .roster h3{font-size:13px;font-weight:600;margin:22px 0 8px;letter-spacing:.02em;}
   .roster p{font-size:14.5px;margin:0 0 12px;}
   .roster .rn{font-weight:600;color:var(--ink-strong);}
@@ -302,14 +303,19 @@ HTML = '''<!DOCTYPE html>
   <div class="wrap">
 
     <nav class="topbar" aria-label="Studio Day">
-      <a class="mark" href="index.html">Studio&nbsp;Day</a>
+      <a class="mark" href="index.html">studio<br>day</a>
       <div class="navlinks">
-        <a href="atlas.html" aria-current="page">Atlas</a>
-        <a href="writing.html">Writing</a>
-        <a href="documentation.html">Documentation</a>
-        <a href="year.html">The Year</a>
-        <a href="studies.html">Studies</a>
-        <a href="teaching.html">Teaching</a>
+        <a href="ceiling.html">ceiling</a>
+        <a href="calendar.html">calendar</a>
+        <a href="atlas.html" aria-current="page">atlas</a>
+        <a href="writing.html">writing</a>
+        <a href="documentation.html">documentation</a>
+        <a href="year.html">the year</a>
+        <a href="studies.html">studies</a>
+        <a href="assignments.html">the inquiry</a>
+        <a href="teaching.html">teaching</a>
+        <a href="reference.html">reference</a>
+        <a href="pathways.html">pathways</a>
       </div>
     </nav>
 

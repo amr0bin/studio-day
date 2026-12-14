@@ -20,6 +20,9 @@ do not have to be made again.
 | `documentation.html` | **The capture setup, decided once.** Six rigs that between them feed the website, grant applications, the annual book, video and teaching. Filter by what you need. |
 | `year.html` | **The year.** Twelve months on a wheel, each with what runs, what pauses, the milestone, and how the Monday block is spent. |
 | `atlas.html` | **The atlas.** The artists the practice is in conversation with, and the funders, prizes and residencies that return hours to it. One world map, two layers. |
+| `calendar.html` | **The calendar.** The calls that fit this practice, with what each one needs, and beneath them **the whole field**: every call in the Art Opportunities + Supports kit, by deadline month, filterable by discipline, type and place. |
+| `reference.html` | **Reference.** The kit's guides, templates, rights, money and supports, by category. Each entry opens the full guide in the kit. Generated; see below. |
+| `pathways.html` | **Pathways.** How the opportunities lead to one another, with the published eligibility rule behind each link. |
 
 ## Assets
 
@@ -50,6 +53,41 @@ GitHub Pages from publishing the folder.
 
 **Editing `atlas.html` or `writing.html` by hand will be overwritten** the next
 time their build script runs. Change the script instead.
+
+## The kit
+
+The Art Opportunities + Supports kit lives in Notion
+(<https://art-opportunities-and-supports.notion.site/>) and is woven into three
+places here. The kit stays general, for anyone it is shared with; what fits this
+practice, and why, stays in the curated calendar and the atlas's own entries.
+
+| Kit database | Where it appears | How |
+|---|---|---|
+| Opportunities | `calendar.html`, under "the whole field" | `kit-calls.js`, generated |
+| Venues | `atlas.html`, as "kit venues" | written into the atlas data |
+| Artists to Learn From | `atlas.html`, as "artists to learn from" | written into the atlas data |
+| Reference | `reference.html` | generated page |
+| Pathways | `pathways.html` | copied by hand from the kit page |
+
+`python3 _build/build_kit.py` does all of the generated parts from the snapshot in
+`_build/kit/` (four JSON files, one per database). To refresh, replace those files
+with a new export and run it again; kit entries on the atlas are replaced, never
+doubled. A venue already on the atlas keeps its own entry and gains a link to the
+kit. The curated `calendar-data.js` is untouched by any of this, so the index and
+the year still show only what fits.
+
+Venues and artists are placed at their city, from a table of coordinates in
+`build_kit.py`. A new city in the kit stops the build with a message naming it.
+The atlas does not carry the identity or community fields from Artists to Learn
+From; those stay in the kit beside their sources.
+
+`python3 _build/site_chrome.py` writes the same sidebar navigation into every page.
+Add a page to its list and run it.
+
+**`_build/build_atlas.py` is older than `atlas.html`.** The atlas has been rebuilt
+since as a map of places, and running the old script would replace it. Until the
+script is brought up to date, `atlas.html` is the source, and `build_kit.py`
+patches it in place.
 
 ---
 
