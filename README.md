@@ -78,7 +78,8 @@ the year still show only what fits.
 
 Venues and artists are placed at their city, from a table of coordinates in
 `build_kit.py`. A new city in the kit stops the build with a message naming it.
-The atlas does not carry the identity or community fields from Artists to Learn
+The kit is written as "we"; `build_kit.py` turns its prose to "I" on the way in,
+because this repository is written by me, for me. The atlas does not carry the identity or community fields from Artists to Learn
 From; those stay in the kit beside their sources.
 
 `python3 _build/site_chrome.py` writes the same sidebar navigation into every page.

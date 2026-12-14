@@ -22,6 +22,31 @@ ven = json.load(open(KIT + 'ven.json'))
 art = json.load(open(KIT + 'art.json'))
 ref = json.load(open(KIT + 'ref.json'))
 
+# ───────────────────────────────────────────────────────── first person
+# The kit is written as "we", for everyone it is shared with. Studio Day is
+# written by me, for me, so the kit's own prose is turned to "I" on the way in.
+# Only free-text fields the kit wrote are touched; titles of works, mandates
+# quoted from venues, and career histories are left exactly as they are.
+_FP = [(r"\bwho we are as artists or writers\b", "who I am as an artist or writer"),
+       (r"\bwhy we are the ones\b", "why I am the one"), (r"\b[Ww]e are\b", "I am"), (r"\b[Ww]e were\b", "I was"),
+       (r"\bintroducing you\b", "introducing me"), (r"\b[Yy]ou are\b", "I am"),
+       (r"\b[Ww]e\b", "I"), (r"\bus\b", "me"), (r"\bour\b", "my"), (r"\bOur\b", "My"),
+       (r"\b[Yy]ou\b", "I"), (r"\byour\b", "my"), (r"\bYour\b", "My")]
+def mine(s):
+    if not isinstance(s, str): return s
+    for a, r in _FP: s = re.sub(a, r, s)
+    return s
+for x in opp:
+    for f in ('Pre-deadline steps', 'Limits'): 
+        if f in x: x[f] = mine(x[f])
+for x in ven:
+    if 'Submission requirements' in x: x['Submission requirements'] = mine(x['Submission requirements'])
+for x in art:
+    if 'What we can learn' in x: x['What we can learn'] = mine(x['What we can learn'])
+for x in ref:
+    for f in ('Summary', 'Title', 'Entry type'):
+        if f in x: x[f] = mine(x[f])
+
 name_of = {}
 for x in opp: name_of[x['key']] = x['Opportunity']
 for x in ven: name_of[x['key']] = x['Venue']
@@ -203,7 +228,7 @@ ah = swap(ah, '''  library:   {label:"Libraries",          color:"#8c5a4a", shap
   venue:     {label:"Kit venues",         color:"#a39f9b", shape:"square", kit:true,
               tabs:["In brief","How they program","Proposing"]},
   peer:      {label:"Artists to learn from", color:"#c2a98f", shape:"circle", kit:true,
-              tabs:["In brief","What we can learn","The path"]}
+              tabs:["In brief","What I can learn","The path"]}
 };''', 'kinds')
 ah = swap(ah, 'var activeKind = "all";', 'var activeKind = "own";', 'default filter')
 ah = swap(ah, '''    var shape = K.shape === "square"
@@ -215,7 +240,7 @@ ah = swap(ah, '''    var shape = K.shape === "square"
       ? '<rect class="core" x="-4.2" y="-4.2" width="8.4" height="8.4" rx="1.4"/>'
       : '<circle class="core" r="4.6"/>';''', 'marker size')
 ah = swap(ah, '''  var html = '<button class="chip is-active" data-kind="all" aria-pressed="true">Everything</button>';''',
- '''  var html = '<button class="chip is-active" data-kind="own" aria-pressed="true">The practice</button>' +
+ '''  var html = '<button class="chip is-active" data-kind="own" aria-pressed="true">My practice</button>' +
              '<button class="chip" data-kind="all" aria-pressed="false">Everything, with the kit</button>';''', 'chips')
 ah = swap(ah, 'var on = activeKind === "all" || e.kind === activeKind;',
  'var on = activeKind === "all" || (activeKind === "own" ? !KINDS[e.kind].kit : e.kind === activeKind);', 'filter')
