@@ -24,7 +24,7 @@ Skill, portfolio, belonging.
 
 ### The capacity rule
 
-Sunday ten to six for making. Twenty minutes on weekday mornings. Monday evening for the record, the writing and one letter. Capacity holds two of making, video and selling admin, never three. This year: making, and being seen. Foundations begins in 2028. The Patreon piece is fortnightly until the log shows three months of Sundays kept. The site and this document take five minutes on a Sunday morning and are then closed.
+Sunday ten to six for making. Twenty minutes on weekday mornings. Monday evening for the record, the writing and one letter. Capacity holds two of making, video and selling admin, never three. This year: making, and being seen. Foundations begins in 2028. The Patreon piece is weekly, sometimes twice a week. The site and this document take five minutes on a Sunday morning and are then closed.
 
 ### The nine courses
 
@@ -61,7 +61,7 @@ Each term has one measure drawn from these five. Feeling on a Sunday evening is 
 Two dates decide the shape of the next year, from the record rather than the plan.
 
 - **February 2027**, a quarter in. Has the rhythm held: Sundays kept, sheets released, the critic seen monthly? If yes, and once giving has begun, the giving relationship with Arts Umbrella may be approached; if not, wait for November.
-- **November 2027**, a year in. The portfolio and the critic's view decide: Foundations in 2028 or not; two studio Sundays a month or four; Patreon weekly or fortnightly; and whether the work is valuable enough to institutions to write the first letters, Arts Umbrella with the giving record attached, the paint maker with a year of paintings.
+- **November 2027**, a year in. The portfolio and the critic's view decide: Foundations in 2028 or not; two studio Sundays a month or four; and whether the work is valuable enough to institutions to write the first letters, Arts Umbrella with the giving record attached, the paint maker with a year of paintings.
 
 Each November after that, the coming term is rewritten from the same evidence.
 
@@ -89,7 +89,7 @@ No private names anywhere in the practice's documents. No recitation of achievem
 
 **Field school.** The Audain and the Island, a weekend with the Carr room and the coast.
 
-**Thesis.** Dear Ordinary fortnightly; the book in November.
+**Thesis.** The three series weekly, sometimes twice a week; the book in November.
 
 **Money.** Donations to Arts Umbrella paused on 11 October 2026 until the practice is in the black; from then, ten per cent of sales, quietly. BC Arts Council registration in October and the exhibition-fee record checked, which decides whether the provincial grant is open. Canada Council profile validated. Application fees under $200 for the year.
 
@@ -271,7 +271,7 @@ The second book completed. The portfolio rebuilt against the six questions. The 
 
 **Sunday, ten to six.** Set-up already done. Twenty minutes of gesture. Studies, one an hour, three before lunch, numbered on the back as they come off the table. Lunch away from the table. From a quarter past two, studies or the month's assignment by which Sunday it is, three more hours. Stop while it still wants to go on; log the sheets; write one sentence for Monday. Rinse, cover, leave the palette. Photograph nothing.
 
-**Monday evening.** Record shot of every sheet on the copy stand, same settings. Catalogue entry per sheet, the same fields, nothing decided about showing. Every second Monday, the Patreon piece. One named person written to, a collector or a reader; once a month, the sheets to the critic. The Calendar checked for anything inside thirty days. Stop.
+**Monday evening.** Record shot of every sheet on the copy stand, same settings. Catalogue entry per sheet, the same fields, nothing decided about showing. Every Monday, the Patreon piece. One named person written to, a collector or a reader; once a month, the sheets to the critic. The Calendar checked for anything inside thirty days. Stop.
 
 **The first Monday of the month.** The five measures read: the studies log, the sitting log, the critic's sentence, the portfolio, the room. Ten minutes. Then the month's brief from Part III, and the site closed.
 
