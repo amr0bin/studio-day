@@ -41,7 +41,7 @@ Years one to five are the curriculum I already keep. Years six to ten are a seco
 | 7 · 2032–33 | Invention | Composing from memory and imagination. Narrative painting. | Research as the method, stated and cited. | A peer-reviewed piece that says what the practice has found. | A named collaborator role on a funded project. |
 | 8 · 2033–34 | The second body of work | The large series: twenty or more works, at scale. | A body made with its exhibition and its book in view from the first sheet. | The language at reading level. A conference paper. | A national prize entered with the strongest work of the decade. |
 | 9 · 2034–35 | The exhibition, and the file | The series finished and hung. | The decade's ten dated questions read as one trajectory. | The writing sample chosen. The research proposal drafted. | Solo exhibition at a recognised venue. Work placed in a public collection. Referees asked. |
-| 10 · 2035–36 | The application | The practice continues at its own pace. | The method written down so that it can be taught. | The proposal finished, for whichever door fits. | The doctoral application and the funding file submitted. |
+| 10 · 2035–36 | The application | The practice continues at its own pace. | The method written down so that it can be taught. | The proposal finished, for whichever door fits. | The doctoral application and the funding file prepared, then submitted in fall 2036. |
 
 The studies run through all ten years, whatever else the year holds: 150 a year, the same size, an hour each, numbered in one sequence from S001. That is 1,500 by 2036. That makes any year comparable with any other, so I can see how the practice has changed. Each November I lay that year's studies beside the earlier years' and write down what is different.
 
