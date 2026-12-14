@@ -636,3 +636,13 @@ footer a{font-size:13px;text-transform:lowercase;letter-spacing:0;font-weight:40
 .log-add input,.log-add select{min-width:0;width:100%;}
 .wrap img,.wrap video,.wrap table{max-width:100%;}
 .lanes-wrap,.log{max-width:100%;overflow-x:auto;}
+
+/* ── CURRICULUM ── */
+.essay.curriculum{max-width:1040px;}
+.essay.curriculum > p,.essay.curriculum > ul,.essay.curriculum > ol,.essay.curriculum > h2{max-width:760px;}
+.tablewrap{max-width:100%;overflow-x:auto;margin:0 0 26px;}
+.essay.curriculum table{margin:0;font-size:14px;}
+.essay.curriculum th{font-size:13px;white-space:nowrap;}
+.essay.curriculum td:first-child{color:var(--ink-strong);min-width:120px;}
+.essay.curriculum table.wide{min-width:980px;}
+.essay.curriculum table.wide td:first-child{white-space:nowrap;min-width:0;}

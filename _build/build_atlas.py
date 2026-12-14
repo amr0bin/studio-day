@@ -306,6 +306,7 @@ HTML = '''<!DOCTYPE html>
       <a class="mark" href="index.html">studio<br>day</a>
       <div class="navlinks">
         <a href="ceiling.html">ceiling</a>
+        <a href="curriculum.html">curriculum</a>
         <a href="calendar.html">calendar</a>
         <a href="atlas.html" aria-current="page">atlas</a>
         <a href="writing.html">writing</a>

@@ -56,6 +56,7 @@ s = swap('''  <div class="wrap">
       <a class="mark" href="index.html">studio<br>day</a>
       <div class="navlinks">
         <a href="ceiling.html">ceiling</a>
+        <a href="curriculum.html">curriculum</a>
         <a href="calendar.html">calendar</a>
         <a href="atlas.html">atlas</a>
         <a href="writing.html" aria-current="page">writing</a>

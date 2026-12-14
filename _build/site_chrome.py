@@ -6,7 +6,7 @@ Add a page to PAGES and run it again; every page picks up the new link.
 """
 import re, glob
 
-PAGES = [('ceiling.html', 'ceiling'), ('calendar.html', 'calendar'), ('atlas.html', 'atlas'),
+PAGES = [('ceiling.html', 'ceiling'), ('curriculum.html', 'curriculum'), ('calendar.html', 'calendar'), ('atlas.html', 'atlas'),
          ('writing.html', 'writing'), ('documentation.html', 'documentation'), ('year.html', 'the year'),
          ('studies.html', 'studies'), ('assignments.html', 'the inquiry'), ('teaching.html', 'teaching'),
          ('reference.html', 'reference'), ('pathways.html', 'pathways')]
@@ -20,6 +20,7 @@ def nav(current):
 
 TEMPLATES = {'_build/build_atlas.py': 'atlas.html', '_build/build_writing.py': 'writing.html',
              '_build/reference.template.html': 'reference.html'}
+GENERATED = {'curriculum.html'}  # built from the reference template; nav set here by file name
 for path in sorted(glob.glob('*.html')) + list(TEMPLATES):
     text = open(path).read()
     new, n = re.subn(r'<nav class="topbar".*?</nav>', lambda m: nav(TEMPLATES.get(path, path)), text, count=1, flags=re.S)
