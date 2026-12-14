@@ -43,17 +43,17 @@ Years one to five are the curriculum I already keep. Years six to ten are a seco
 | 9 · 2034–35 | The exhibition, and the file | The series finished and hung. | The decade's ten dated questions read as one trajectory. | The writing sample chosen. The research proposal drafted. | Solo exhibition at a recognised venue. Work placed in a public collection. Referees asked. |
 | 10 · 2035–36 | The application | The practice continues at its own pace. | The method written down so that it can be taught. | The proposal finished, for whichever door fits. | The doctoral application and the funding file submitted. |
 
-The studies run through all ten years, whatever else the year holds: the same size, an hour each, numbered in one sequence from S001. That makes any year comparable with any other, so I can see how the practice has changed. Each November I lay that year's studies beside the earlier years' and write down what is different.
+The studies run through all ten years, whatever else the year holds: 150 a year, the same size, an hour each, numbered in one sequence from S001. That is 1,500 by 2036. That makes any year comparable with any other, so I can see how the practice has changed. Each November I lay that year's studies beside the earlier years' and write down what is different.
 
 Decembers stay clear in every year. The two degree stretches (2027 to 2029, and 2031 to 2033) take twenty hours a week in term, so those years keep the Sundays and add nothing else.
 
 ## What I will have produced, year by year
 
-Every year also adds the same four things: that year's studies, numbered and catalogued in the one sequence that runs the whole decade; about fifty essays; one dated question paragraph; and the annual book each November.
+Every year also adds the same four things: 150 studies, numbered and catalogued in the one sequence that runs the whole decade; about fifty essays; one dated question paragraph; and the annual book each November.
 
 | By the end of | In the studio | In writing | Out in the world |
 | --- | --- | --- | --- |
-| Year 1 · 2027 | 150 numbered studies. Twelve assignments, including a still life on panel, a figure in a room at 16 × 20, and one large piece at 36 × 48. A twelve-image portfolio. | A year of weekly essays across the three series. The first question paragraph. The first book. | The first studies release. Entries to a portrait open, the Kingston Prize, and Salt Spring. One members' wall. |
+| Year 1 · 2027 | Twelve assignments, including a still life on panel, a figure in a room at 16 × 20, and one large piece at 36 × 48. A twelve-image portfolio. | A year of weekly essays across the three series. The first question paragraph. The first book. | The first studies release. Entries to a portrait open, the Kingston Prize, and Salt Spring. One members' wall. |
 | Year 2 · 2028 | Eight larger works, four on panel. A workshop week's drawings. | The sixteen modules written up as the pages Foundations teaches from. One essay taken to seminar standard. The second book. | The first grant application. A year of quarterly releases. |
 | Year 3 · 2029 | A body of twenty works under one thesis. The drawings for the care commission. | The first placed piece. An exhibition proposal. The third book, with the interviews. | Foundations stage 1, recorded and on sale. The commission delivered, with a talk. |
 | Year 4 · 2030 | A group of larger paintings. | A doctoral prospectus. A second essay rewritten for a journal. The fourth book. | Stage 2. A public talk. Work placed on consignment or with a gallery. A larger grant application. |
@@ -80,7 +80,7 @@ Seven stages, each with a test I can see in the work. I move on when the test is
 
 What I do every year, whatever the stage:
 
-- Make the studies, in the same format and the same numbered sequence, in every one of the ten years.
+- Make 150 studies, in the same format and the same numbered sequence, in every one of the ten years.
 - Draw from life every week, and keep the sitting log.
 - Twenty minutes on weekday mornings: hands, feet, heads.
 - One technical problem a month, taken from what the last painting could not do.
